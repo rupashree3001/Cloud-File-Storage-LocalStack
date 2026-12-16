@@ -1,0 +1,7 @@
+localstack-data/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+*.log
